@@ -1,0 +1,33 @@
+id = "myrqv0x.blackwire"
+name = "Blackwire"
+version = "0.1.0"
+description = "Six hacker-terminal themes on pure black: green, cyan, amber, violet, pink and red."
+authors = ["MyrQv0x"]
+license = "MIT"
+categories = ["themes"]
+icon = "icon.svg"
+engines.openidea = "^1.2"
+
+[[contributes.themes]]
+path = "themes/blackwire-green.theme.json"
+editor-scheme = "themes/blackwire-green.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-cyan.theme.json"
+editor-scheme = "themes/blackwire-cyan.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-amber.theme.json"
+editor-scheme = "themes/blackwire-amber.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-violet.theme.json"
+editor-scheme = "themes/blackwire-violet.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-pink.theme.json"
+editor-scheme = "themes/blackwire-pink.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-red.theme.json"
+editor-scheme = "themes/blackwire-red.scheme.json"
