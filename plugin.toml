@@ -1,7 +1,7 @@
 id = "myrqv0x.blackwire"
 name = "Blackwire"
 version = "0.1.0"
-description = "Six hacker-terminal themes on pure black: green, cyan, amber, violet, pink and red."
+description = "Eight hacker-terminal themes on pure black: green, cyan, amber, violet, pink, red, white and rainbow."
 authors = ["MyrQv0x"]
 license = "MIT"
 categories = ["themes"]
@@ -31,3 +31,11 @@ editor-scheme = "themes/blackwire-pink.scheme.json"
 [[contributes.themes]]
 path = "themes/blackwire-red.theme.json"
 editor-scheme = "themes/blackwire-red.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-white.theme.json"
+editor-scheme = "themes/blackwire-white.scheme.json"
+
+[[contributes.themes]]
+path = "themes/blackwire-rainbow.theme.json"
+editor-scheme = "themes/blackwire-rainbow.scheme.json"
