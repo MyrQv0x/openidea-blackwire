@@ -1,6 +1,6 @@
 id = "myrqv0x.blackwire"
 name = "Blackwire"
-version = "0.1.0"
+version = "0.2.0"
 description = "Eight hacker-terminal themes on pure black: green, cyan, amber, violet, pink, red, white and rainbow."
 authors = ["MyrQv0x"]
 license = "MIT"
